@@ -1,0 +1,13 @@
+{
+  "name": "aguja-y-vinilo-tienda",
+  "version": "1.0.0",
+  "description": "Tienda web de música con carrito, 3 ofertas y notificaciones a Telegram",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aguja &amp; Vinilo · Indie Rock Store</title>
+  <link rel="icon" type="image/png" href="img/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout-principal">
+    <aside class="sidebar">
+      <div class="marca">
+        <img src="img/logo.png" alt="Logo Aguja & Vinilo" class="logo-img" />
+        <div>
+          <h1>AGUJA &amp; VINILO</h1>
+          <p class="eslogan">Indie · Rock · Audio</p>
+        </div>
+      </div>
+
+      <nav aria-label="Navegación lateral">
+        <ul class="menu-lateral">
+          <li><a href="#presentacion"><span class="nav-num">01</span> Inicio</a></li>
+          <li><a href="#ofertas"><span class="nav-num">02</span> Promociones</a></li>
+          <li><a href="#seccion-cd"><span class="nav-num">03</span> Discos CD (25)</a></li>
+          <li><a href="#seccion-vinilo"><span class="nav-num">04</span> Vinilos (10)</a></li>
+          <li><a href="#seccion-casete"><span class="nav-num">05</span> Casetes (5)</a></li>
+          <li><a href="#seccion-playera"><span class="nav-num">06</span> Playeras (5)</a></li>
+          <li><a href="#seccion-audio"><span class="nav-num">07</span> Audio Hi-Fi (5)</a></li>
+          <li>
+            <a href="#carrito" class="link-carrito">
+              <span><span class="nav-num">08</span> Mi Carrito</span>
+              <span id="contador-nav" class="badge-contador">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-nota">
+        <p>50 artículos en catálogo · Compra simulada</p>
+      </div>
+    </aside>
+
+    <div class="contenido-principal">
+      <main class="contenedor">
+        <section id="presentacion" class="hero animar-entrada">
+          <span class="hero-tag">Sello Independiente</span>
+          <h2>Catálogo Completo · 50 Artículos Indie &amp; Rock</h2>
+          <p>
+            Explora 25 discos CD, 10 vinilos, 5 casetes, 5 playeras de gira y 5 equipos de audio.
+            Usa el menú lateral para saltar directo a cada sección y aprovecha nuestras promociones automáticas.
+          </p>
+        </section>
+
+        <section id="ofertas" class="seccion-ofertas animar-entrada">
+          <h2>Promociones vigentes</h2>
+          <div class="grid-ofertas">
+            <article class="oferta-card">
+              <span class="etiqueta">Oferta 1 · Porcentaje</span>
+              <h3>20 % en todos los Vinilos</h3>
+              <p>Descuento directo del 20 % aplicado automáticamente en cualquiera de los 10s vinilos.</p>
+            </article>
+            <article class="oferta-card">
+              <span class="etiqueta">Oferta 2 · 2×1</span>
+              <h3>2×1 en Casetes Retro</h3>
+              <p>Por cada 2 casetes en tu carrito (del mismo título), el segundo es completamente gratis.</p>
+            </article>
+            <article class="oferta-card">
+              <span class="etiqueta">Oferta 3 · Monto mínimo</span>
+              <h3>10 % extra desde $1,000 MXN</h3>
+              <p>Si tu compra alcanza $1,000 MXN o más tras las promos anteriores, obtienes un 10 % adicional.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="seccion-cd" class="seccion-catalogo">
+          <div class="titulo-seccion">
+            <h2>Discos CD (25)</h2>
+            <p class="subtitulo-seccion">Ediciones de estudio y en vivo</p>
+          </div>
+          <div id="grid-cd" class="grid-productos"></div>
+        </section>
+
+        <section id="seccion-vinilo" class="seccion-catalogo">
+          <div class="titulo-seccion">
+            <h2>Vinilos (10) · 20 % DTO</h2>
+            <p class="subtitulo-seccion">LP de 180g y ediciones especiales</p>
+          </div>
+          <div id="grid-vinilo" class="grid-productos"></div>
+        </section>
+
+        <section id="seccion-casete" class="seccion-catalogo">
+          <div class="titulo-seccion">
+            <h2>Casetes (5) · Promo 2×1</h2>
+            <p class="subtitulo-seccion">Cintas analógicas y mixtapes</p>
+          </div>
+          <div id="grid-casete" class="grid-productos"></div>
+        </section>
+
+        <section id="seccion-playera" class="seccion-catalogo">
+          <div class="titulo-seccion">
+            <h2>Playeras Merch (5)</h2>
+            <p class="subtitulo-seccion">Cortes oversize y ediciones de gira</p>
+          </div>
+          <div id="grid-playera" class="grid-productos"></div>
+        </section>
+
+        <section id="seccion-audio" class="seccion-catalogo">
+          <div class="titulo-seccion">
+            <h2>Dispositivos de Sonido (5)</h2>
+            <p class="subtitulo-seccion">Bocinas, audífonos y tornamesas</p>
+          </div>
+          <div id="grid-audio" class="grid-productos"></div>
+        </section>
+
+        <section id="carrito" class="seccion-carrito">
+          <h2>Tu carrito de compras</h2>
+          <div id="carrito-items" class="carrito-items">
+            <p class="carrito-vacio">Aún no has agregado productos al carrito.</p>
+          </div>
+
+          <div class="carrito-resumen">
+            <div class="linea-resumen">
+              <span>Subtotal (sin descuentos):</span>
+              <strong id="subtotal-valor">$0.00 MXN</strong>
+            </div>
+            <div id="detalle-descuentos" class="detalle-descuentos"></div>
+            <div class="linea-resumen total-final">
+              <span>Total final:</span>
+              <strong id="total-valor">$0.00 MXN</strong>
+            </div>
+            <button id="btn-confirmar" class="btn-confirmar" disabled>Confirmar compra</button>
+            <p id="estado-compra" class="estado-compra" role="status" aria-live="polite"></p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="pie">
+        <div class="contenedor">
+          <p>Aguja &amp; Vinilo · Indie Rock Store · Compra simulada sin cobros reales</p>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
